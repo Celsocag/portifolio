@@ -183,7 +183,7 @@ export default function Home() {
               </p>
               <div className="flex flex-col gap-4 sm:flex-row">
                 <Button size="lg" asChild className="bg-blue-600 text-white hover:bg-blue-700">
-                  <a href="/curriculo-celso-goncalves.pdf" download>
+                  <a href={language === "en" ? "/resume-celso-goncalves.pdf" : "/curriculo-celso-goncalves.pdf"} download>
                     <Download className="mr-2 h-4 w-4" aria-hidden="true" />
                     {t("downloadCV")}
                   </a>
