@@ -25,7 +25,7 @@ export default function Header() {
       <nav className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8" role="navigation" aria-label={t("mainNavigation")}>
         <div className="flex justify-between h-16">
           <div className="flex items-center">
-            <Link href="/" className="text-xl font-bold text-gray-900 dark:text-white transition-colors duration-300">
+            <Link href="/" className="whitespace-nowrap text-lg font-bold text-gray-900 sm:text-xl dark:text-white transition-colors duration-300">
               Celso Gonçalves
             </Link>
           </div>
@@ -91,8 +91,8 @@ export default function Header() {
               aria-label={t("toggleLanguage")}
               className="text-gray-700 dark:text-gray-300"
             >
-              <Globe className="h-4 w-4" />
-              {language === "en" ? "Português" : "English"}
+              <Globe className="h-4 w-4" aria-hidden="true" />
+              {language === "en" ? "PT" : "EN"}
             </Button>
 
             <Button variant="ghost" size="sm" onClick={() => setIsMenuOpen(!isMenuOpen)}>

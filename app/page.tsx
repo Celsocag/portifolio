@@ -16,15 +16,18 @@ import {
   Linkedin,
   Calendar,
   Briefcase,
-  Download,
-} from "lucide-react"
+  Download, ChevronDown } from "lucide-react"
 import { useLanguage } from "@/lib/contexts/language-context"
 import { getTranslation } from "@/lib/i18n"
-import React from "react"
+import React, { useState } from "react"
 
 export default function Home() {
   const { language } = useLanguage()
   const t = (key: keyof (typeof import("@/lib/i18n").translations)["pt-BR"]) => getTranslation(language, key)
+
+  const [expanded, setExpanded] = useState<number[]>([])
+  const toggleExperience = (index: number) =>
+    setExpanded((prev) => (prev.includes(index) ? prev.filter((i) => i !== index) : [...prev, index]))
 
   const skillGroups = [
     {
@@ -346,13 +349,30 @@ export default function Home() {
                           <span className="text-sm">{experience.period}</span>
                         </div>
                       </div>
-                      <div className="mb-4 mt-1 flex items-center">
-                        <Briefcase className="mr-1 h-4 w-4 text-blue-600 dark:text-blue-400" />
+                      <div className="mt-1 flex items-start">
+                        <Briefcase className="mr-1 mt-1.5 h-4 w-4 shrink-0 text-blue-600 dark:text-blue-400" aria-hidden="true" />
                         <span className="text-lg font-medium text-blue-600 transition-colors duration-300 dark:text-blue-400">
                           {experience.company}
                         </span>
                       </div>
-                      <ul className="list-inside list-disc space-y-2 text-gray-700 transition-colors duration-300 dark:text-gray-300">
+                      <button
+                        type="button"
+                        onClick={() => toggleExperience(index)}
+                        aria-expanded={expanded.includes(index)}
+                        aria-controls={`experience-details-${index}`}
+                        className="mt-4 inline-flex items-center text-sm font-medium text-gray-700 hover:text-gray-900 focus-visible:outline-blue-500 dark:text-gray-300 dark:hover:text-white"
+                      >
+                        {expanded.includes(index) ? t("showLess") : t("showMore")}
+                        <ChevronDown
+                          className={`ml-1 h-4 w-4 transition-transform ${expanded.includes(index) ? "rotate-180" : ""}`}
+                          aria-hidden="true"
+                        />
+                      </button>
+                      <ul
+                        id={`experience-details-${index}`}
+                        hidden={!expanded.includes(index)}
+                        className="mt-4 list-inside list-disc space-y-2 text-gray-700 transition-colors duration-300 dark:text-gray-300"
+                      >
                         {experience.description.map((item, i) => (
                           <li key={i}>{item}</li>
                         ))}

@@ -43,8 +43,10 @@ export const translations = {
     // Contact Section
     contactTitle: "Vamos Trabalhar Juntos",
     contactDescription:
-      "Estou sempre interessado em novas oportunidades e projetos empolgantes. Sinta-se à vontade para entrar em contato através de qualquer um dos canais abaixo.",
+      "Entre em contato através de qualquer um dos canais abaixo.",
     email: "Email",
+    showMore: "Ver mais",
+    showLess: "Ver menos",
     skillsFrontEnd: "Front-end",
     skillsQuality: "Qualidade, acessibilidade e métricas",
     skillsTools: "APIs, back-end e ferramentas",
@@ -114,8 +116,10 @@ export const translations = {
     // Contact Section
     contactTitle: "Let's Work Together",
     contactDescription:
-      "I'm always interested in new opportunities and exciting projects. Feel free to reach out through any of the channels below.",
+      "Get in touch through any of the channels below.",
     email: "Email",
+    showMore: "Show more",
+    showLess: "Show less",
     skillsFrontEnd: "Front-end",
     skillsQuality: "Quality, accessibility & analytics",
     skillsTools: "APIs, back-end & tools",
