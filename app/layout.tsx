@@ -10,36 +10,36 @@ import { LanguageProvider } from "@/lib/contexts/language-context"
 const inter = Inter({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
-  title: "Celso Albuquerque - Desenvolvedor Frontend",
+  title: "Celso Gonçalves - Desenvolvedor Front-end Sênior | Angular | TypeScript",
   description:
-    "Portfólio de Celso Albuquerque, um desenvolvedor frontend apaixonado por criar experiências web bonitas, funcionais e intuitivas para o usuário.",
+    "Portfólio de Celso Gonçalves, um desenvolvedor frontend apaixonado por criar experiências web bonitas, funcionais e intuitivas para o usuário.",
   keywords: "desenvolvedor frontend, React, Next.js, JavaScript, TypeScript, desenvolvimento web, Angular, SQL Server",
-  authors: [{ name: "Celso Albuquerque" }],
-  creator: "Celso Albuquerque",
-  publisher: "Celso Albuquerque",
+  authors: [{ name: "Celso Gonçalves" }],
+  creator: "Celso Gonçalves",
+  publisher: "Celso Gonçalves",
   robots: "index, follow",
   openGraph: {
     type: "website",
     locale: "pt_BR",
     alternateLocale: "en_US",
-    siteName: "Celso Albuquerque - Desenvolvedor Frontend",
-    title: "Celso Albuquerque - Desenvolvedor Frontend",
+    siteName: "Celso Gonçalves - Desenvolvedor Front-end Sênior | Angular | TypeScript",
+    title: "Celso Gonçalves - Desenvolvedor Front-end Sênior | Angular | TypeScript",
     description:
-      "Portfólio de Celso Albuquerque, um desenvolvedor frontend apaixonado por criar experiências web bonitas, funcionais e intuitivas para o usuário.",
+      "Portfólio de Celso Gonçalves, um desenvolvedor frontend apaixonado por criar experiências web bonitas, funcionais e intuitivas para o usuário.",
     images: [
       {
         url: "/og-image.jpg",
         width: 1200,
         height: 630,
-        alt: "Celso Albuquerque - Desenvolvedor Frontend",
+        alt: "Celso Gonçalves - Desenvolvedor Front-end Sênior | Angular | TypeScript",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Celso Albuquerque - Desenvolvedor Frontend",
+    title: "Celso Gonçalves - Desenvolvedor Front-end Sênior | Angular | TypeScript",
     description:
-      "Portfólio de Celso Albuquerque, um desenvolvedor frontend apaixonado por criar experiências web bonitas, funcionais e intuitivas para o usuário.",
+      "Portfólio de Celso Gonçalves, um desenvolvedor frontend apaixonado por criar experiências web bonitas, funcionais e intuitivas para o usuário.",
     images: ["/og-image.jpg"],
   }
 };

@@ -17,7 +17,7 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           <div>
-            <h3 className="text-lg font-semibold mb-4">Celso Albuquerque</h3>
+            <h3 className="text-lg font-semibold mb-4">Celso Gonçalves</h3>
             <p className="text-gray-600 dark:text-gray-300 transition-colors duration-300">{t("footerDescription")}</p>
           </div>
 
@@ -87,7 +87,7 @@ export default function Footer() {
         </div>
 
         <div className="mt-8 pt-8 border-t border-gray-200 dark:border-gray-700 text-center">
-          <p className="text-gray-500 dark:text-gray-400 transition-colors duration-300">© 2025 Celso Albuquerque. {t("allRightsReserved")}</p>
+          <p className="text-gray-500 dark:text-gray-400 transition-colors duration-300">© 2026 Celso Gonçalves. {t("allRightsReserved")}</p>
         </div>
       </div>
     </footer>

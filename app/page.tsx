@@ -65,7 +65,7 @@ export default function Home() {
       title: t("angularFullstack"),
       description: t("angularFullstackDesc"),
       image: "/placeholder.svg?height=200&width=300",
-      tech: ["Node.js", "Angular", "MongoDb"],
+      tech: ["Node.js", "Angular", "MongoDB"],
       github: "https://github.com/Celsocag/angular_fullstack",
       demo: "",
     },
@@ -73,7 +73,7 @@ export default function Home() {
       title: t("dashboardTitle"),
       description: t("dashboardDesc"),
       image: "/placeholder.svg?height=200&width=300",
-      tech: ["React", "Next.js", "Charts.js"],
+      tech: ["React", "Next.js", "Chart.js"],
       github: "",
       demo: "/dashboard",
     },
@@ -82,92 +82,112 @@ export default function Home() {
   const experiences = {
     "pt-BR": [
       {
-        company: "ACT Digital",
-        title: "Engenheiro de Software",
-        period: "Outubro 2025 - Atualmente",
-        description: [],
+        company: "act digital (alocado na F1RST Digital Services)",
+        title: "Desenvolvedor Front-End Sênior",
+        period: "Outubro 2025 - O momento",
+        description: [
+          "Atuo como desenvolvedor front-end na ACT, alocado na F1RST Digital Services.",
+          "Participei da migração do Internet Banking legado para a nova plataforma mobile, desenvolvendo em Angular/TypeScript as novas telas que rodam em WebView dentro do app e são usadas por milhões de clientes. Nesse processo, implementei o rastreamento de eventos e do comportamento de usuários no Google Analytics, com relatórios em tempo real para iOS e Android, cuidei da acessibilidade das telas (ARIA) e desenvolvi testes unitários e E2E nas duas plataformas.",
+          "Uso ferramentas de IA, como Devin e GitHub Copilot, para acelerar as entregas sem perder qualidade.",
+          "Desenvolvo e mantenho aplicações e pacotes internos que outros produtos da F1RST reutilizam.",
+        ],
         logo: "https://media.licdn.com/dms/image/v2/D4D0BAQHovPVPTiORFA/company-logo_200_200/company-logo_200_200/0/1721908604071/think4_logo?e=1755129600&v=beta&t=MJR4sTEOSTgPx3kqGSRwmV0qJuDom9fS5kZWlYQl7tQ",
       },
       {
-        company: "Geração TI Desenvolvimento e consultoria",
-        title: "Desenvolvedor Frontend Senior II",
-        period: "Julho 2025 - Novembro 2025",
+        company: "Geração TI Desenvolvimento e Consultoria (alocado no BTG Pactual)",
+        title: "Desenvolvedor Front-End Sênior II",
+        period: "Julho 2025 - Outubro 2025",
         description: [
-          "Atuei como Desenvolvedor Frontend alocado na equipe de Tecnologia do BTG Pactual, desenvolvendo e mantendo aplicações web com Angular, aplicando práticas de código limpo, componentização e design responsivo.",
-          "Atuei no desenho de arquiteturas de soluções escaláveis, resolução de problemas complexos de layout e garantia de qualidade por meio de testes unitários.",
-          "Participei de cerimônias ágeis e colaborei utilizando GIT para versionamento de código.",
+          "Atuei como Desenvolvedor Frontend, alocado no time de Tecnologia do BTG Pactual, com desenvolvimento e manutenção de aplicações web com Angular, aplicando boas práticas de Clean Code, componentização e design responsivo. Atuando em arquitetura de soluções escaláveis, resolução de problemas complexos de layout e garantia de qualidade por meio de testes unitários. Participando em cerimônias ágeis e colaborando utilizando GIT para versionamento de código.",
         ],
         logo: "https://media.licdn.com/dms/image/v2/D4D0BAQHovPVPTiORFA/company-logo_200_200/company-logo_200_200/0/1721908604071/think4_logo?e=1755129600&v=beta&t=MJR4sTEOSTgPx3kqGSRwmV0qJuDom9fS5kZWlYQl7tQ",
       },
       {
         company: "Think4",
-        title: "Desenvolvedor Frontend",
+        title: "Desenvolvedor Web Front-end",
         period: "Novembro 2021 - Fevereiro 2025",
         description: [
-          "Desenvolvi sites, hotsites e campanhas digitais para grandes clientes.",
-          "Refatorei sistemas front-end legados, modernizando interfaces e melhorando a experiência do usuário.",
-          "Implementei interfaces de usuário seguindo boas práticas como BEM, design responsivo e código limpo.",
-          "Realizei manipulação de bancos de dados, incluindo criação, alteração e consultas em tabelas para o desenvolvimento de soluções.",
-          "Apoiei desenvolvedores júnior na resolução de problemas técnicos, revisão de código e boas práticas de desenvolvimento.",
+          "Atuei na Think4, agência de marketing digital com portfólio de grandes marcas como Nike, Red Bull, Vitacon e São Judas, contribuindo com o desenvolvimento de soluções digitais de alto impacto.",
+          "Desenvolvi sites, hotsites e campanhas digitais para clientes como Nike e Jequiti, com foco em performance, responsividade e experiência do usuário.",
+          "Refatorei sistemas legados, modernizando interfaces e aplicando boas práticas de usabilidade e acessibilidade.",
+          "Implementei interfaces com HTML, CSS e JavaScript, com foco em código limpo, reutilização de componentes e escalabilidade.",
+          "Criei componentes dinâmicos reutilizáveis e integrei APIs REST para consumo de dados em tempo real.",
+          "Colaborei com a equipe de design para garantir alinhamento visual e funcional nas entregas.",
+          "Utilizei Git para controle de versionamento, participando ativamente do fluxo de pull requests e feature branches.",
+          "Criei automações com Gulp para resolver cenários específicos e otimizar o processo de desenvolvimento.",
+          "Apoiei na identificação e correção de bugs, contribuindo para a maior estabilidade das entregas.",
+          "Realizei ajustes em banco de dados MSSQL, com consultas, alterações e modelagens básicas de apoio ao front-end.",
         ],
         logo: "https://media.licdn.com/dms/image/v2/D4D0BAQHovPVPTiORFA/company-logo_200_200/company-logo_200_200/0/1721908604071/think4_logo?e=1755129600&v=beta&t=MJR4sTEOSTgPx3kqGSRwmV0qJuDom9fS5kZWlYQl7tQ",
       },
       {
-        company: "Exclusiva Sexshop",
-        title: "Desenvolvedor Frontend",
+        company: "Exclusiva Sex Shop",
+        title: "Desenvolvedor de Front-end",
         period: "Novembro 2020 - Novembro 2021",
         description: [
-          "Desenvolvi e mantive a plataforma de e-commerce em Angular",
-          "Implementei princípios de design responsivo,",
-          "Colaborei com designers UX/UI para criar interfaces intuitivas e experiências de usuário fluidas",
-          "Pesquisei e implementei soluções tecnológicas, incluindo o uso de pacotes externos e estratégias para otimização de desempenho em dispositivos móveis.",
-          "Realizei análises de performance com o Google Lighthouse e implementei melhorias para aumentar as pontuações de carregamento, acessibilidade e boas práticas.",
+          "Atuei como único desenvolvedor front-end no projeto de desenvolvimento do e-commerce da Exclusiva Sex Shop, uma das maiores redes de sex shop do Brasil, com forte presença no comércio eletrônico.",
+          "Desenvolvi e mantive interfaces responsivas com Angular (versão 2+), utilizando HTML5, CSS3 (SASS), Bootstrap e Material Design, com base em layouts definidos pela equipe de design.",
+          "Implementei componentes reutilizáveis e lógica de exibição dinâmica com TypeScript e Angular, seguindo boas práticas de estrutura de projeto.",
+          "Criei landing pages promocionais com foco em usabilidade e taxa de conversão.",
+          "Pesquisei e integrei bibliotecas de componentes Angular para acelerar o desenvolvimento e garantir consistência visual.",
+          "Realizei integração com APIs RESTful, estruturando o consumo de dados com serviços e observables.",
+          "Analisei e otimizei a performance da aplicação com Lighthouse, promovendo melhorias em tempo de carregamento, acessibilidade e SEO.",
         ],
         logo: "https://media.licdn.com/dms/image/v2/C4E0BAQEudSLDl1ccow/company-logo_200_200/company-logo_200_200/0/1631312273160?e=1755129600&v=beta&t=O30S9GIyEQyHE4LCHWsb2K2xfwJe7LZwzarFoTmAZNo",
       },
     ],
     en: [
       {
-        company: "ACT Digital",
-        title: "Software Engineer",
-        period: "October 2025 - Present",
-        description: [],
-        logo: "https://media.licdn.com/dms/image/v2/D4D0BAQHovPVPTiORFA/company-logo_200_200/company-logo_200_200/0/1721908604071/think4_logo?e=1755129600&v=beta&t=MJR4sTEOSTgPx3kqGSRwmV0qJuDom9fS5kZWlYQl7tQ",
-      },
-      {
-        company: "Geração TI Desenvolvimento e consultoria",
-        title: "Senior Frontend Developer II",
-        period: "July 2025 - November 2025",
+        company: "act digital (assigned to F1RST Digital Services)",
+        title: "Senior Front-End Developer",
+        period: "October 2025 – Present",
         description: [
-          "Worked as a Frontend Developer assigned to BTG Pactual's Technology team, developing and maintaining web applications with Angular, applying clean code practices, componentization, and responsive design.",
-          "Worked on designing scalable solution architectures, resolving complex layout issues, and ensuring quality through unit testing.",
-          "Participated in agile ceremonies and collaborated using Git for source control.",
+          "I work as a front-end developer at ACT, assigned to F1RST Digital Services.",
+          "I took part in the migration of the legacy Internet Banking to the new mobile platform, developing in Angular/TypeScript the new screens that run in a WebView inside the app and are used by millions of customers. During this process, I implemented event and user behavior tracking in Google Analytics, with real-time reports for iOS and Android, handled screen accessibility (ARIA), and built unit and E2E tests for both platforms.",
+          "I use AI tools such as Devin and GitHub Copilot to speed up delivery without compromising quality.",
+          "I develop and maintain internal applications and packages that other F1RST products reuse.",
         ],
         logo: "https://media.licdn.com/dms/image/v2/D4D0BAQHovPVPTiORFA/company-logo_200_200/company-logo_200_200/0/1721908604071/think4_logo?e=1755129600&v=beta&t=MJR4sTEOSTgPx3kqGSRwmV0qJuDom9fS5kZWlYQl7tQ",
       },
       {
-        company: "Exclusiva Sexshop",
-        title: "Frontend Developer",
-        period: "November 2020 – November 2021",
+        company: "Geração TI Desenvolvimento e Consultoria (assigned to BTG Pactual)",
+        title: "Senior Front-End Developer II",
+        period: "July 2025 – October 2025",
         description: [
-          "Developed and maintained the e-commerce platform using Angular.",
-          "Implemented responsive design principles to ensure cross-device usability.",
-          "Collaborated with UX/UI designers to create intuitive interfaces and smooth user experiences.",
-          "Researched and implemented technical solutions, including external packages and performance optimization strategies for mobile devices.",
-          "Performed performance audits using Google Lighthouse and implemented improvements to increase scores in loading speed, accessibility, and best practices.",
+          "Worked as a Front-End Developer assigned to BTG Pactual's Technology team, developing and maintaining Angular web applications and applying Clean Code best practices, componentization, and responsive design. Worked on scalable solution architecture, solving complex layout problems, and ensuring quality through unit testing. Took part in agile ceremonies and collaborated using Git for version control.",
+        ],
+        logo: "https://media.licdn.com/dms/image/v2/D4D0BAQHovPVPTiORFA/company-logo_200_200/company-logo_200_200/0/1721908604071/think4_logo?e=1755129600&v=beta&t=MJR4sTEOSTgPx3kqGSRwmV0qJuDom9fS5kZWlYQl7tQ",
+      },
+      {
+        company: "Think4",
+        title: "Front-End Web Developer",
+        period: "November 2021 – February 2025",
+        description: [
+          "Worked at Think4, a digital marketing agency whose portfolio includes major brands such as Nike, Red Bull, Vitacon, and São Judas, contributing to the development of high-impact digital solutions.",
+          "Developed websites, microsites, and digital campaigns for clients such as Nike and Jequiti, focusing on performance, responsiveness, and user experience.",
+          "Refactored legacy systems, modernizing interfaces and applying usability and accessibility best practices.",
+          "Built interfaces with HTML, CSS, and JavaScript, focusing on clean code, component reuse, and scalability.",
+          "Created reusable dynamic components and integrated REST APIs for real-time data consumption.",
+          "Collaborated with the design team to ensure visual and functional alignment across deliveries.",
+          "Used Git for version control, actively participating in the pull request and feature branch workflow.",
+          "Created Gulp automations to handle specific scenarios and optimize the development process.",
+          "Helped identify and fix bugs, contributing to more stable deliveries.",
+          "Made adjustments to MSSQL databases, including queries, changes, and basic modeling to support the front end.",
         ],
         logo: "https://media.licdn.com/dms/image/v2/C4E0BAQEudSLDl1ccow/company-logo_200_200/company-logo_200_200/0/1631312273160?e=1755129600&v=beta&t=O30S9GIyEQyHE4LCHWsb2K2xfwJe7LZwzarFoTmAZNo",
       },
       {
-        company: "Think4",
-        title: "Frontend Developer",
-        period: "November 2021 – February 2025",
+        company: "Exclusiva Sex Shop",
+        title: "Front-End Developer",
+        period: "November 2020 – November 2021",
         description: [
-          "Developed websites, hotsites, and digital campaigns for high-profile clients.",
-          "Refactored legacy front-end systems, modernizing interfaces and improving user experience.",
-          "Implemented user interfaces following best practices such as BEM, responsive design, and clean code.",
-          "Handled database tasks, including creating, modifying, and querying tables to support solution development.",
-          "Supported junior developers with technical problem-solving, code reviews, and guidance on best practices.",
+          "Worked as the sole front-end developer on the e-commerce project for Exclusiva Sex Shop, one of the largest sex shop chains in Brazil, with a strong online presence.",
+          "Developed and maintained responsive interfaces with Angular (2+), using HTML5, CSS3 (SASS), Bootstrap, and Material Design, based on layouts defined by the design team.",
+          "Implemented reusable components and dynamic display logic with TypeScript and Angular, following project structure best practices.",
+          "Created promotional landing pages focused on usability and conversion rate.",
+          "Researched and integrated Angular component libraries to speed up development and ensure visual consistency.",
+          "Integrated RESTful APIs, structuring data consumption with services and observables.",
+          "Analyzed and optimized application performance with Lighthouse, improving load time, accessibility, and SEO.",
         ],
         logo: "https://media.licdn.com/dms/image/v2/D4D0BAQHovPVPTiORFA/company-logo_200_200/company-logo_200_200/0/1721908604071/think4_logo?e=1755129600&v=beta&t=MJR4sTEOSTgPx3kqGSRwmV0qJuDom9fS5kZWlYQl7tQ",
       },
@@ -184,7 +204,7 @@ export default function Home() {
           <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-2">
             <div>
               <h1 className="mb-6 text-4xl font-bold text-gray-900 transition-colors duration-300 dark:text-white md:text-6xl">
-                {t("heroTitle")} <span className="text-blue-600 dark:text-blue-400">Celso Albuquerque</span>
+                {t("heroTitle")} <span className="text-blue-600 dark:text-blue-400">Celso Gonçalves</span>
               </h1>
               <p className="mb-8 text-xl text-gray-600 transition-colors duration-300 dark:text-gray-300">
                 {t("heroDescription")}
@@ -206,7 +226,7 @@ export default function Home() {
             <div className="flex justify-center">
               <Image
                 src="/user.jpg?height=400&width=400"
-                alt="Celso Albuquerque"
+                alt="Celso Gonçalves"
                 width={400}
                 height={400}
                 className="rounded-full shadow-2xl"
