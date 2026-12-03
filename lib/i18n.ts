@@ -21,7 +21,7 @@ export const translations = {
     // About Section
     aboutTitle: "Sobre Mim",
     aboutDescription:
-      "Desenvolvedor front-end com mais de 6 anos de experiência, especializado em Angular e TypeScript, com atuação recente no setor bancário. Na F1RST Digital Services, participei da migração do Internet Banking legado para a nova plataforma mobile, desenvolvendo em Angular as telas que rodam em WebView no app e são usadas por milhões de clientes. Nesse projeto, trabalhei com rastreamento de eventos no Google Analytics, acessibilidade (ARIA) e testes unitários e E2E para iOS e Android. Hoje desenvolvo e mantenho aplicações e pacotes internos reutilizados por outros produtos da empresa. Antes disso, atuei no time de Tecnologia do BTG Pactual, desenvolvi sites e campanhas digitais para marcas como Nike e Jequiti em uma agência e fui o único desenvolvedor front-end de um e-commerce, onde otimizei performance, acessibilidade e SEO com Lighthouse. No dia a dia, uso ferramentas de IA como Devin e GitHub Copilot para acelerar as entregas.",
+      "Sou desenvolvedor front-end com mais de 6 anos de experiência na construção de aplicações web usando diversas tecnologias. Comprometido com uma arquitetura de código limpa e escalável, focando em soluções simples e eficientes.",
     cleanCode: "Código Limpo",
     cleanCodeDesc: "Escrevendo código sustentável, escalável e eficiente.",
    accessibility: "Acessibilidade",
@@ -102,7 +102,7 @@ export const translations = {
     // About Section
     aboutTitle: "About Me",
     aboutDescription:
-      "Front-end developer with over 6 years of experience, specialized in Angular and TypeScript, with recent experience in the banking sector. At F1RST Digital Services, I took part in the migration of the legacy Internet Banking to the new mobile platform, developing in Angular the screens that run in a WebView inside the app and are used by millions of customers. In this project, I worked with event tracking in Google Analytics, accessibility (ARIA), and unit and E2E tests for iOS and Android. Today I develop and maintain internal applications and packages reused by other products across the company. Before that, I worked on BTG Pactual's Technology team, developed websites and digital campaigns for brands such as Nike and Jequiti at a digital agency, and was the sole front-end developer of an e-commerce platform, where I optimized performance, accessibility, and SEO with Lighthouse. In my day-to-day work, I use AI tools such as Devin and GitHub Copilot to speed up delivery.",
+      "I am a front-end developer with over 6 years of experience building web applications using various technologies. Committed to clean and scalable code architecture, focusing on simple and efficient solutions.",
     cleanCode: "Clean Code",
     cleanCodeDesc: "Writing maintainable, scalable, and efficient code.",
     accessibility: "Accessibility",
