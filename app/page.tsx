@@ -16,6 +16,7 @@ import {
   Linkedin,
   Calendar,
   Briefcase,
+  Download,
 } from "lucide-react"
 import { useLanguage } from "@/lib/contexts/language-context"
 import { getTranslation } from "@/lib/i18n"
@@ -181,6 +182,12 @@ export default function Home() {
                 {t("heroDescription")}
               </p>
               <div className="flex flex-col gap-4 sm:flex-row">
+                <Button size="lg" asChild className="bg-blue-600 text-white hover:bg-blue-700">
+                  <a href="/curriculo-celso-goncalves.pdf" download>
+                    <Download className="mr-2 h-4 w-4" aria-hidden="true" />
+                    {t("downloadCV")}
+                  </a>
+                </Button>
                 <Button
                   variant="outline"
                   size="lg"

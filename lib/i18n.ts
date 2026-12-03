@@ -15,6 +15,7 @@ export const translations = {
     heroTitle: "Olá, eu sou",
     heroDescription:
       "Desenvolvedor Front-end Sênior | Angular | TypeScript",
+    downloadCV: "Baixar Currículo (PDF)",
     getInTouch: "Entre em Contato",
 
     // About Section
@@ -77,6 +78,7 @@ export const translations = {
     heroTitle: "Hi, I'm",
     heroDescription:
       "Senior Front-End Developer | Angular | TypeScript",
+    downloadCV: "Download Resume (PDF)",
     getInTouch: "Get In Touch",
 
     // About Section
