@@ -45,7 +45,9 @@ export const translations = {
     contactDescription:
       "Estou sempre interessado em novas oportunidades e projetos empolgantes. Sinta-se à vontade para entrar em contato através de qualquer um dos canais abaixo.",
     email: "Email",
-    phone: "Whatsapp",
+    phone: "WhatsApp",
+    whatsappMessage: "Olá, Celso! Vi seu portfólio e gostaria de conversar.",
+    whatsappAria: "Conversar no WhatsApp: +55 11 97828-3108",
     linkedin: "LinkedIn",
     connectWithMe: "Conecte-se comigo",
     github: "GitHub",
@@ -108,7 +110,9 @@ export const translations = {
     contactDescription:
       "I'm always interested in new opportunities and exciting projects. Feel free to reach out through any of the channels below.",
     email: "Email",
-    phone: "Phone",
+    phone: "WhatsApp",
+    whatsappMessage: "Hi Celso! I saw your portfolio and would like to talk.",
+    whatsappAria: "Chat on WhatsApp: +55 11 97828-3108",
     linkedin: "LinkedIn",
     connectWithMe: "Connect with me",
     github: "GitHub",

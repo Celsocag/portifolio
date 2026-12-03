@@ -432,12 +432,12 @@ export default function Home() {
 
             {/* Phone */}
             <a
-              href="https://wa.me/5511978283108"
+              href={`https://wa.me/5511978283108?text=${encodeURIComponent(t("whatsappMessage"))}`}
               target="_blank"
               rel="noopener noreferrer"
               className="group bg-white dark:bg-gray-800 p-6 rounded-lg border border-gray-200 dark:border-gray-700 hover:border-green-500 dark:hover:border-green-400 transition-all duration-300 hover:transform hover:scale-105 focus-visible:outline-green-500 shadow-sm hover:shadow-md"
               role="listitem"
-              aria-label="Ligar para +55 11 978283108"
+              aria-label={t("whatsappAria")}
             >
               <div className="text-center">
                 <Phone
