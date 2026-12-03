@@ -14,7 +14,7 @@ export const translations = {
     // Hero Section
     heroTitle: "Olá, eu sou",
     heroDescription:
-      "Um desenvolvedor frontend apaixonado por criar experiências web bonitas, funcionais e intuitivas para o usuário.",
+      "Desenvolvedor Front-end Sênior | Angular | TypeScript",
     viewMyWork: "Ver Meu Trabalho",
     getInTouch: "Entre em Contato",
 
@@ -39,23 +39,6 @@ export const translations = {
     skillsTitle: "Habilidades & Tecnologias",
     skillsDescription: "Tecnologias com as quais trabalho diariamente",
 
-    // Projects Section
-    projectsTitle: "Projetos",
-    projectsDescription: "Projetos para Aprimoramento Técnico",
-    recipeApp: "Receitas IA",
-    recipeAppDesc:
-      "Um aplicativo simples e interativo que utiliza inteligência artificial para criar receitas com base nos ingredientes que você já tem em casa. Basta adicionar os itens à sua lista e o app gera uma receita personalizada usando IA via Hugging Face.",
-    formsTitle: "Suíte de Formulários Interativos",
-    formsDesc:
-      "Coleção abrangente de formulários com validação, múltiplos tipos de entrada e design responsivo. Inclui formulários de contato, pesquisa e registro.",
-    angularFullstack: "Angular Fullstack",
-    angularFullstackDesc:
-      "Desenvolvendo uma aplicação Angular fullstack do zero (Em andamento...)",
-    dashboardTitle: "Dashboard de Gerenciamento de Tarefas",
-    dashboardDesc:
-      "Interface de dashboard moderna com visualização de dados, tabelas responsivas e componentes interativos para gerenciamento de projetos.",
-    code: "Código",
-    demo: "Demo",
 
     // Contact Section
     contactTitle: "Vamos Trabalhar Juntos",
@@ -70,9 +53,8 @@ export const translations = {
     responseTime: "Normalmente respondo em até 24 horas. Ansioso para ouvir de você!",
 
     // Footer
-    footerDescription: "Desenvolvedor Frontend apaixonado por criar experiências web bonitas e funcionais.",
+    footerDescription: "Desenvolvedor Front-end Sênior | Angular | TypeScript",
     quickLinks: "Links Rápidos",
-    projects: "Projetos",
     connect: "Conectar",
     allRightsReserved: "Todos os direitos reservados.",
 
@@ -84,8 +66,8 @@ export const translations = {
 
     // Meta
     metaDescription:
-      "Portfólio de Celso Gonçalves, um desenvolvedor frontend apaixonado por criar experiências web bonitas, funcionais e intuitivas para o usuário.",
-    metaKeywords: "desenvolvedor frontend, React, Next.js, JavaScript, TypeScript, desenvolvimento web",
+      "Portfólio de Celso Gonçalves, desenvolvedor front-end sênior especializado em Angular e TypeScript.",
+    metaKeywords: "desenvolvedor front-end sênior, Angular, TypeScript, RxJS, JavaScript, acessibilidade, desenvolvimento web",
   },
   en: {
     // Navigation
@@ -95,7 +77,7 @@ export const translations = {
     // Hero Section
     heroTitle: "Hi, I'm",
     heroDescription:
-      "A passionate frontend developer who loves creating beautiful, functional, and user-friendly web experiences.",
+      "Senior Front-End Developer | Angular | TypeScript",
     viewMyWork: "View My Work",
     getInTouch: "Get In Touch",
 
@@ -120,23 +102,6 @@ export const translations = {
     skillsTitle: "Skills & Technologies",
     skillsDescription: "Technologies I work with on a daily basis",
 
-    // Projects Section
-    projectsTitle: "Projects",
-    projectsDescription: "Skill-Building Projects",
-    recipeApp: "AI Recipes",
-    recipeAppDesc:
-      "A simple and interactive app that uses artificial intelligence to create recipes based on the ingredients you already have at home. Just add the items to your list, and the app generates a personalized recipe using AI via Hugging Face.",
-    formsTitle: "Interactive Form Suite",
-    formsDesc:
-      "Comprehensive form collection with validation, multiple input types, and responsive design. Includes contact, survey, and registration forms.",
-    angularFullstack: "Angular fullstack",
-    angularFullstackDesc:
-      "Angular fullstack app from the start(WIP)",
-    dashboardTitle: "Task Management Dashboard",
-    dashboardDesc:
-      "Modern dashboard interface with data visualization, responsive tables, and interactive components for project management.",
-    code: "Code",
-    demo: "Demo",
 
     // Contact Section
     contactTitle: "Let's Work Together",
@@ -151,9 +116,8 @@ export const translations = {
     responseTime: "I typically respond within 24 hours. Looking forward to hearing from you!",
 
     // Footer
-    footerDescription: "Frontend Developer passionate about creating beautiful and functional web experiences.",
+    footerDescription: "Senior Front-End Developer | Angular | TypeScript",
     quickLinks: "Quick Links",
-    projects: "Projects",
     connect: "Connect",
     allRightsReserved: "All rights reserved.",
 
@@ -165,8 +129,8 @@ export const translations = {
 
     // Meta
     metaDescription:
-      "Portfolio of Celso Gonçalves, a passionate frontend developer specializing in React, Next.js, and modern web technologies.",
-    metaKeywords: "frontend developer, React, Next.js, JavaScript, TypeScript, web development",
+      "Portfolio of Celso Gonçalves, a senior front-end developer specialized in Angular and TypeScript.",
+    metaKeywords: "senior front-end developer, Angular, TypeScript, RxJS, JavaScript, accessibility, web development",
   },
 }
 

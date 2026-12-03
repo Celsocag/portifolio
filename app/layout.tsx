@@ -12,8 +12,8 @@ const inter = Inter({ subsets: ["latin"] })
 export const metadata: Metadata = {
   title: "Celso Gonçalves - Desenvolvedor Front-end Sênior | Angular | TypeScript",
   description:
-    "Portfólio de Celso Gonçalves, um desenvolvedor frontend apaixonado por criar experiências web bonitas, funcionais e intuitivas para o usuário.",
-  keywords: "desenvolvedor frontend, React, Next.js, JavaScript, TypeScript, desenvolvimento web, Angular, SQL Server",
+    "Portfólio de Celso Gonçalves, desenvolvedor front-end sênior especializado em Angular e TypeScript.",
+  keywords: "desenvolvedor front-end sênior, Angular, TypeScript, RxJS, JavaScript, acessibilidade, desenvolvimento web, SQL Server",
   authors: [{ name: "Celso Gonçalves" }],
   creator: "Celso Gonçalves",
   publisher: "Celso Gonçalves",
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     siteName: "Celso Gonçalves - Desenvolvedor Front-end Sênior | Angular | TypeScript",
     title: "Celso Gonçalves - Desenvolvedor Front-end Sênior | Angular | TypeScript",
     description:
-      "Portfólio de Celso Gonçalves, um desenvolvedor frontend apaixonado por criar experiências web bonitas, funcionais e intuitivas para o usuário.",
+      "Portfólio de Celso Gonçalves, desenvolvedor front-end sênior especializado em Angular e TypeScript.",
     images: [
       {
         url: "/og-image.jpg",
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Celso Gonçalves - Desenvolvedor Front-end Sênior | Angular | TypeScript",
     description:
-      "Portfólio de Celso Gonçalves, um desenvolvedor frontend apaixonado por criar experiências web bonitas, funcionais e intuitivas para o usuário.",
+      "Portfólio de Celso Gonçalves, desenvolvedor front-end sênior especializado em Angular e TypeScript.",
     images: ["/og-image.jpg"],
   }
 };

@@ -18,7 +18,6 @@ export default function Header() {
   const navigation = [
     { name: t("home"), href: "/" },
     { name: t("experienceTitle"), href: "/#experience" },
-    { name: t("projectsTitle"), href: "/#projects" },
   ]
 
   return (

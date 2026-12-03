@@ -3,11 +3,10 @@
 import Image from "next/image"
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
 import {
   Github,
-  ExternalLink,
   Code,
   Accessibility,
   Smartphone,
@@ -27,56 +26,28 @@ export default function Home() {
   const t = (key: keyof (typeof import("@/lib/i18n").translations)["pt-BR"]) => getTranslation(language, key)
 
   const skills = [
-    "React",
-    "Next.js",
     "Angular",
     "TypeScript",
+    "RxJS",
     "JavaScript",
-    "Tailwind CSS",
-    "Gulp",
-    "Bootstrap",
-    "Sass",
     "HTML5",
     "CSS3",
-    "Node.js",
-    "Microsoft SQL Server",
+    "Sass",
+    "Bootstrap",
+    "Material Design",
+    "REST APIs",
+    "Google Analytics",
+    "Accessibility (ARIA)",
+    "Unit & E2E Testing",
+    "Lighthouse",
+    "Gulp",
     "Git",
+    "Microsoft SQL Server",
+    "React",
+    "Next.js",
+    "Tailwind CSS",
+    "Node.js",
     "Figma",
-    "Responsive Design",
-  ]
-
-  const projects = [
-    {
-      title: t("recipeApp"),
-      description: t("recipeAppDesc"),
-      image: "/recipeApp.png?height=200&width=300",
-      tech: ["React.js", "Vite", "@huggingface/inference", "React Markdown"],
-      github: "https://github.com/Celsocag/recipe-app",
-      demo: "",
-    },
-    {
-      title: t("formsTitle"),
-      description: t("formsDesc"),
-      image: "/forms.png?height=200&width=300",
-      tech: ["React", "TypeScript", "Form Validation"],
-      demo: "/forms",
-    },
-    {
-      title: t("angularFullstack"),
-      description: t("angularFullstackDesc"),
-      image: "/placeholder.svg?height=200&width=300",
-      tech: ["Node.js", "Angular", "MongoDB"],
-      github: "https://github.com/Celsocag/angular_fullstack",
-      demo: "",
-    },
-    {
-      title: t("dashboardTitle"),
-      description: t("dashboardDesc"),
-      image: "/placeholder.svg?height=200&width=300",
-      tech: ["React", "Next.js", "Chart.js"],
-      github: "",
-      demo: "/dashboard",
-    },
   ]
 
   const experiences = {
@@ -211,7 +182,7 @@ export default function Home() {
               </p>
               <div className="flex flex-col gap-4 sm:flex-row">
                 <Button size="lg" asChild className="bg-blue-600 text-white hover:bg-blue-700">
-                  <Link href="#projects">{t("viewMyWork")}</Link>
+                  <Link href="#experience">{t("viewMyWork")}</Link>
                 </Button>
                 <Button
                   variant="outline"
@@ -412,95 +383,6 @@ export default function Home() {
               >
                 {skill}
               </Badge>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Projects Section */}
-      <section
-        id="projects"
-        className="bg-white py-20 transition-colors duration-300 dark:bg-gray-900"
-        aria-labelledby="projects-heading"
-      >
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="mb-16 text-center">
-            <h2
-              id="projects-heading"
-              className="mb-4 text-3xl font-bold text-gray-900 transition-colors duration-300 dark:text-white md:text-4xl"
-            >
-              {t("projectsTitle")}
-            </h2>
-            <p className="text-lg text-gray-600 transition-colors duration-300 dark:text-gray-300">
-              {t("projectsDescription")}
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
-            {projects.map((project, index) => (
-              <Card
-                key={index}
-                className="overflow-hidden border-gray-200 bg-white transition-all duration-300 hover:shadow-lg dark:border-gray-700 dark:bg-gray-800"
-              >
-                <div className="relative aspect-video">
-                  <Image
-                    src={project.image || "/placeholder.svg"}
-                    alt={`Screenshot do projeto ${project.title}`}
-                    fill
-                    className="object-cover"
-                  />
-                </div>
-                <CardHeader>
-                  <CardTitle className="text-gray-900 transition-colors duration-300 dark:text-white">
-                    {project.title}
-                  </CardTitle>
-                  <CardDescription className="text-gray-600 transition-colors duration-300 dark:text-gray-300">
-                    {project.description}
-                  </CardDescription>
-                </CardHeader>
-                <CardContent>
-                  <div
-                    className="mb-4 flex flex-wrap gap-2"
-                    role="list"
-                    aria-label={`Tecnologias usadas no projeto ${project.title}`}
-                  >
-                    {project.tech.map((tech) => (
-                      <Badge
-                        key={tech}
-                        variant="outline"
-                        className="border-gray-300 text-gray-700 dark:border-gray-600 dark:text-gray-300"
-                        role="listitem"
-                      >
-                        {tech}
-                      </Badge>
-                    ))}
-                  </div>
-                  <div className="flex gap-2">
-                    {project.github ? (
-                      <Button
-                        variant="outline"
-                        size="sm"
-                        asChild
-                        className="border-gray-300 text-gray-700 hover:bg-gray-50 dark:border-gray-600 dark:text-gray-300 dark:hover:bg-gray-700"
-                      >
-                        <Link href={project.github} aria-label={`Ver código do projeto ${project.title}`}>
-                          <Github className="mr-2 h-4 w-4" aria-hidden="true" />
-                          {t("code")}
-                        </Link>
-                      </Button>
-                    ) : null}
-
-                    {project.demo ? (
-                      <Button size="sm" asChild className="bg-blue-600 text-white hover:bg-blue-700">
-                        <Link href={project.demo} aria-label={`Ver demonstração do projeto ${project.title}`}>
-                          <ExternalLink className="mr-2 h-4 w-4" aria-hidden="true" />
-                          {t("demo")}
-                        </Link>
-                      </Button>
-                    ) : null}
-                  </div>
-                </CardContent>
-              </Card>
             ))}
           </div>
         </div>
