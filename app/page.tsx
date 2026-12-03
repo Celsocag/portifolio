@@ -170,7 +170,7 @@ export default function Home() {
           <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-2">
             <div>
               <h1 className="mb-6 text-4xl font-bold text-gray-900 transition-colors duration-300 dark:text-white md:text-6xl">
-                {t("heroTitle")} <br className="sm:hidden" />
+                {t("heroTitle")} <br />
                 <span className="text-blue-600 dark:text-blue-400">Celso Gonçalves</span>
               </h1>
               <p className="mb-8 text-xl text-gray-600 transition-colors duration-300 dark:text-gray-300">
