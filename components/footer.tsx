@@ -17,12 +17,12 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           <div>
-            <h3 className="text-lg font-semibold mb-4">Celso Gonçalves</h3>
+            <h2 className="text-lg font-semibold mb-4">Celso Gonçalves</h2>
             <p className="text-gray-600 dark:text-gray-300 transition-colors duration-300">{t("footerDescription")}</p>
           </div>
 
           <div>
-            <h3 className="text-lg font-semibold mb-4">{t("quickLinks")}</h3>
+            <h2 className="text-lg font-semibold mb-4">{t("quickLinks")}</h2>
             <nav aria-label="Links do rodapé">
               <ul className="space-y-2">
                 <li>
@@ -54,14 +54,13 @@ export default function Footer() {
           </div>
 
           <div>
-            <h3 className="text-lg font-semibold mb-4">{t("connect")}</h3>
-            <div className="flex space-x-4" role="list" aria-label="Redes sociais">
+            <h2 className="text-lg font-semibold mb-4">{t("connect")}</h2>
+            <div className="flex space-x-4">
               <Link
                 href="https://github.com/Celsocag"
                 target="_blank"
                    className="text-gray-600 dark:text-gray-300 hover:text-gray-900 dark:hover:text-white transition-colors focus-visible:outline-blue-500"
                 aria-label="GitHub"
-                role="listitem"
               >
                 <Github className="h-6 w-6" aria-hidden="true" />
               </Link>
@@ -70,7 +69,6 @@ export default function Footer() {
                 target="_blank"
                    className="text-gray-600 dark:text-gray-300 hover:text-gray-900 dark:hover:text-white transition-colors focus-visible:outline-blue-500"
                 aria-label="LinkedIn"
-                role="listitem"
               >
                 <Linkedin className="h-6 w-6" aria-hidden="true" />
               </Link>
@@ -78,7 +76,6 @@ export default function Footer() {
                 href="mailto:celsoalbugo@gmail.com"
                    className="text-gray-600 dark:text-gray-300 hover:text-gray-900 dark:hover:text-white transition-colors focus-visible:outline-blue-500"
                 aria-label="Email"
-                role="listitem"
               >
                 <Mail className="h-6 w-6" aria-hidden="true" />
               </Link>

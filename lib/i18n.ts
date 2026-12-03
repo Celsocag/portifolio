@@ -20,6 +20,7 @@ export const translations = {
 
     // About Section
     aboutTitle: "Sobre Mim",
+    aboutHighlights: "Diferenciais",
     aboutDescription:
       "Sou desenvolvedor front-end com mais de 6 anos de experiência na construção de aplicações web usando diversas tecnologias. Comprometido com uma arquitetura de código limpa e escalável, focando em soluções simples e eficientes.",
     cleanCode: "Código Limpo",
@@ -95,6 +96,7 @@ export const translations = {
 
     // About Section
     aboutTitle: "About Me",
+    aboutHighlights: "Highlights",
     aboutDescription:
       "I am a front-end developer with over 6 years of experience building web applications using various technologies. Committed to clean and scalable code architecture, focusing on simple and efficient solutions.",
     cleanCode: "Clean Code",

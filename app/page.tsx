@@ -235,6 +235,8 @@ export default function Home() {
           <div
             className="-mx-4 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 pb-4 md:mx-0 md:grid md:grid-cols-2 md:gap-8 md:overflow-visible md:px-0 md:pb-0 lg:grid-cols-4"
             role="list"
+            tabIndex={0}
+            aria-label={t("aboutHighlights")}
           >
             <Card
               role="listitem"
@@ -449,14 +451,11 @@ export default function Home() {
 
           <div
             className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-4"
-            role="list"
-            aria-label="Métodos de contato"
           >
             {/* Email */}
             <a
               href="mailto:celsoalbugo@gmail.com"
               className="group bg-white dark:bg-gray-800 p-6 rounded-lg border border-gray-200 dark:border-gray-700 hover:border-blue-500 dark:hover:border-blue-400 transition-all duration-300 hover:transform hover:scale-105 focus-visible:outline-blue-500 shadow-sm hover:shadow-md"
-              role="listitem"
               aria-label={t("emailAria")}
             >
               <div className="text-center">
@@ -477,7 +476,6 @@ export default function Home() {
               target="_blank"
               rel="noopener noreferrer"
               className="group bg-white dark:bg-gray-800 p-6 rounded-lg border border-gray-200 dark:border-gray-700 hover:border-green-500 dark:hover:border-green-400 transition-all duration-300 hover:transform hover:scale-105 focus-visible:outline-green-500 shadow-sm hover:shadow-md"
-              role="listitem"
               aria-label={t("whatsappAria")}
             >
               <div className="text-center">
@@ -496,7 +494,6 @@ export default function Home() {
               target="_blank"
               rel="noopener noreferrer"
               className="group bg-white dark:bg-gray-800 p-6 rounded-lg border border-gray-200 dark:border-gray-700 hover:border-blue-600 dark:hover:border-blue-500 transition-all duration-300 hover:transform hover:scale-105 focus-visible:outline-blue-600 shadow-sm hover:shadow-md"
-              role="listitem"
               aria-label="Conectar no LinkedIn (abre em nova aba)"
             >
               <div className="text-center">
@@ -515,7 +512,6 @@ export default function Home() {
               target="_blank"
               rel="noopener noreferrer"
               className="group bg-white dark:bg-gray-800 p-6 rounded-lg border border-gray-200 dark:border-gray-700 hover:border-purple-500 dark:hover:border-purple-400 transition-all duration-300 hover:transform hover:scale-105 focus-visible:outline-purple-500 shadow-sm hover:shadow-md"
-              role="listitem"
               aria-label="Ver perfil no GitHub (abre em nova aba)"
             >
               <div className="text-center">
