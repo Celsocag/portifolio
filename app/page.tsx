@@ -26,30 +26,21 @@ export default function Home() {
   const { language } = useLanguage()
   const t = (key: keyof (typeof import("@/lib/i18n").translations)["pt-BR"]) => getTranslation(language, key)
 
-  const skills = [
-    "Angular",
-    "TypeScript",
-    "RxJS",
-    "JavaScript",
-    "HTML5",
-    "CSS3",
-    "Sass",
-    "Bootstrap",
-    "Material Design",
-    "REST APIs",
-    "Google Analytics",
-    "Accessibility (ARIA)",
-    "Unit & E2E Testing",
-    "Lighthouse",
-    "Gulp",
-    "Git",
-    "Microsoft SQL Server",
-    "React",
-    "Next.js",
-    "Tailwind CSS",
-    "Node.js",
-    "Figma",
-  ]
+  const skillGroups = [
+    {
+      title: "skillsFrontEnd",
+      items: ["Angular", "TypeScript", "RxJS", "JavaScript", "React", "Next.js", "HTML5", "CSS3", "Sass", "Tailwind CSS", "Bootstrap", "Material Design"],
+    },
+    {
+      title: "skillsQuality",
+      items: ["Unit & E2E Testing", "Accessibility (ARIA)", "Lighthouse", "Google Analytics"],
+    },
+    {
+      title: "skillsTools",
+      items: ["REST APIs", "Node.js", "Microsoft SQL Server", "Git", "Gulp", "Figma"],
+    },
+  ] as const
+  const highlightedSkills = ["Angular", "TypeScript"]
 
   const experiences = {
     "pt-BR": [
@@ -176,7 +167,8 @@ export default function Home() {
           <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-2">
             <div>
               <h1 className="mb-6 text-4xl font-bold text-gray-900 transition-colors duration-300 dark:text-white md:text-6xl">
-                {t("heroTitle")} <span className="text-blue-600 dark:text-blue-400">Celso Gonçalves</span>
+                {t("heroTitle")} <br className="sm:hidden" />
+                <span className="text-blue-600 dark:text-blue-400">Celso Gonçalves</span>
               </h1>
               <p className="mb-8 text-xl text-gray-600 transition-colors duration-300 dark:text-gray-300">
                 {t("heroDescription")}
@@ -198,13 +190,13 @@ export default function Home() {
                 </Button>
               </div>
             </div>
-            <div className="flex justify-center">
+            <div className="order-first flex justify-center lg:order-none">
               <Image
                 src="/user.jpg?height=400&width=400"
                 alt="Celso Gonçalves"
                 width={400}
                 height={400}
-                className="rounded-full shadow-2xl"
+                className="h-48 w-48 rounded-full object-cover shadow-2xl sm:h-64 sm:w-64 lg:h-[400px] lg:w-[400px]"
                 priority
               />
             </div>
@@ -237,8 +229,14 @@ export default function Home() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-4">
-            <Card className="border-gray-200 bg-white text-center transition-colors duration-300 dark:border-gray-700 dark:bg-gray-800">
+          <div
+            className="-mx-4 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 pb-4 md:mx-0 md:grid md:grid-cols-2 md:gap-8 md:overflow-visible md:px-0 md:pb-0 lg:grid-cols-4"
+            role="list"
+          >
+            <Card
+              role="listitem"
+              className="w-[80%] shrink-0 snap-center border-gray-200 bg-white text-center transition-colors duration-300 dark:border-gray-700 dark:bg-gray-800 md:w-auto"
+            >
               <CardHeader>
                 <Code
                   className="mx-auto mb-4 h-12 w-12 text-blue-600 transition-colors duration-300 dark:text-blue-400"
@@ -253,7 +251,10 @@ export default function Home() {
               </CardContent>
             </Card>
 
-            <Card className="border-gray-200 bg-white text-center transition-colors duration-300 dark:border-gray-700 dark:bg-gray-800">
+            <Card
+              role="listitem"
+              className="w-[80%] shrink-0 snap-center border-gray-200 bg-white text-center transition-colors duration-300 dark:border-gray-700 dark:bg-gray-800 md:w-auto"
+            >
               <CardHeader>
                 <Accessibility
                   className="mx-auto mb-4 h-12 w-12 text-blue-600 transition-colors duration-300 dark:text-blue-400"
@@ -268,7 +269,10 @@ export default function Home() {
               </CardContent>
             </Card>
 
-            <Card className="border-gray-200 bg-white text-center transition-colors duration-300 dark:border-gray-700 dark:bg-gray-800">
+            <Card
+              role="listitem"
+              className="w-[80%] shrink-0 snap-center border-gray-200 bg-white text-center transition-colors duration-300 dark:border-gray-700 dark:bg-gray-800 md:w-auto"
+            >
               <CardHeader>
                 <Smartphone
                   className="mx-auto mb-4 h-12 w-12 text-blue-600 transition-colors duration-300 dark:text-blue-400"
@@ -283,7 +287,10 @@ export default function Home() {
               </CardContent>
             </Card>
 
-            <Card className="border-gray-200 bg-white text-center transition-colors duration-300 dark:border-gray-700 dark:bg-gray-800">
+            <Card
+              role="listitem"
+              className="w-[80%] shrink-0 snap-center border-gray-200 bg-white text-center transition-colors duration-300 dark:border-gray-700 dark:bg-gray-800 md:w-auto"
+            >
               <CardHeader>
                 <Zap
                   className="mx-auto mb-4 h-12 w-12 text-blue-600 transition-colors duration-300 dark:text-blue-400"
@@ -377,16 +384,30 @@ export default function Home() {
             </p>
           </div>
 
-          <div className="flex flex-wrap justify-center gap-4" role="list" aria-label="Lista de tecnologias">
-            {skills.map((skill) => (
-              <Badge
-                key={skill}
-                variant="secondary"
-                className="bg-gray-200 px-4 py-2 text-lg text-gray-900 transition-colors duration-300 dark:bg-gray-700 dark:text-gray-100"
-                role="listitem"
+          <div className="grid gap-6 lg:grid-cols-3">
+            {skillGroups.map((group) => (
+              <div
+                key={group.title}
+                className="rounded-lg border border-gray-200 bg-white p-6 transition-colors duration-300 dark:border-gray-700 dark:bg-gray-900"
               >
-                {skill}
-              </Badge>
+                <h3 className="mb-4 text-lg font-semibold text-gray-900 dark:text-white">{t(group.title)}</h3>
+                <ul className="flex flex-wrap gap-2">
+                  {group.items.map((skill) => (
+                    <li key={skill}>
+                      <Badge
+                        variant="secondary"
+                        className={
+                          highlightedSkills.includes(skill)
+                            ? "bg-blue-600 px-3 py-1 text-base text-white hover:bg-blue-600"
+                            : "bg-gray-200 px-3 py-1 text-base text-gray-900 transition-colors duration-300 dark:bg-gray-700 dark:text-gray-100"
+                        }
+                      >
+                        {skill}
+                      </Badge>
+                    </li>
+                  ))}
+                </ul>
+              </div>
             ))}
           </div>
         </div>

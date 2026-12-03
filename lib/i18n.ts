@@ -45,6 +45,9 @@ export const translations = {
     contactDescription:
       "Estou sempre interessado em novas oportunidades e projetos empolgantes. Sinta-se à vontade para entrar em contato através de qualquer um dos canais abaixo.",
     email: "Email",
+    skillsFrontEnd: "Front-end",
+    skillsQuality: "Qualidade, acessibilidade e métricas",
+    skillsTools: "APIs, back-end e ferramentas",
     phone: "WhatsApp",
     whatsappMessage: "Olá, Celso! Vi seu portfólio e gostaria de conversar.",
     whatsappAria: "Enviar mensagem no WhatsApp",
@@ -113,6 +116,9 @@ export const translations = {
     contactDescription:
       "I'm always interested in new opportunities and exciting projects. Feel free to reach out through any of the channels below.",
     email: "Email",
+    skillsFrontEnd: "Front-end",
+    skillsQuality: "Quality, accessibility & analytics",
+    skillsTools: "APIs, back-end & tools",
     phone: "WhatsApp",
     whatsappMessage: "Hi Celso! I saw your portfolio and would like to talk.",
     whatsappAria: "Send a message on WhatsApp",
