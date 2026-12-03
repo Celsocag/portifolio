@@ -25,7 +25,7 @@ export default function Header() {
       <nav className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8" role="navigation" aria-label={t("mainNavigation")}>
         <div className="flex justify-between h-16">
           <div className="flex items-center">
-            <Link href="/" className="whitespace-nowrap text-lg font-bold text-gray-900 sm:text-xl dark:text-white transition-colors duration-300">
+            <Link href="/" className="whitespace-nowrap text-base font-bold min-[360px]:text-lg text-gray-900 sm:text-xl dark:text-white transition-colors duration-300">
               Celso Gonçalves
             </Link>
           </div>
@@ -71,7 +71,7 @@ export default function Header() {
           </div>
 
           {/* Mobile menu button */}
-          <div className="md:hidden flex items-center space-x-2">
+          <div className="md:hidden flex items-center">
             {/* Mobile Theme Toggle */}
             <Button
               variant="ghost"
@@ -95,7 +95,13 @@ export default function Header() {
               {language === "en" ? "PT" : "EN"}
             </Button>
 
-            <Button variant="ghost" size="sm" onClick={() => setIsMenuOpen(!isMenuOpen)}>
+            <Button
+              variant="ghost"
+              size="sm"
+              onClick={() => setIsMenuOpen(!isMenuOpen)}
+              aria-label={isMenuOpen ? t("closeMenu") : t("openMenu")}
+              aria-expanded={isMenuOpen}
+            >
               {isMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
             </Button>
           </div>

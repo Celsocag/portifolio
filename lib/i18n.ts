@@ -45,6 +45,8 @@ export const translations = {
     contactDescription:
       "Entre em contato através de qualquer um dos canais abaixo.",
     email: "Email",
+    openMenu: "Abrir menu",
+    closeMenu: "Fechar menu",
     showMore: "Ver mais",
     showLess: "Ver menos",
     skillsFrontEnd: "Front-end",
@@ -118,6 +120,8 @@ export const translations = {
     contactDescription:
       "Get in touch through any of the channels below.",
     email: "Email",
+    openMenu: "Open menu",
+    closeMenu: "Close menu",
     showMore: "Show more",
     showLess: "Show less",
     skillsFrontEnd: "Front-end",

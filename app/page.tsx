@@ -360,7 +360,7 @@ export default function Home() {
                         onClick={() => toggleExperience(index)}
                         aria-expanded={expanded.includes(index)}
                         aria-controls={`experience-details-${index}`}
-                        className="mt-4 inline-flex items-center text-sm font-medium text-gray-700 hover:text-gray-900 focus-visible:outline-blue-500 dark:text-gray-300 dark:hover:text-white"
+                        className="mt-2 inline-flex min-h-11 items-center text-sm font-medium text-gray-700 hover:text-gray-900 focus-visible:outline-blue-500 dark:text-gray-300 dark:hover:text-white"
                       >
                         {expanded.includes(index) ? t("showLess") : t("showMore")}
                         <ChevronDown

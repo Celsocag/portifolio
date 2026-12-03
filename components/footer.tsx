@@ -28,7 +28,7 @@ export default function Footer() {
                 <li>
                   <Link
                     href="/"
-                       className="text-gray-600 dark:text-gray-300 hover:text-gray-900 dark:hover:text-white transition-colors focus-visible:outline-blue-500"
+                       className="inline-block py-1 text-gray-600 dark:text-gray-300 hover:text-gray-900 dark:hover:text-white transition-colors focus-visible:outline-blue-500"
                   >
                     {t("home")}
                   </Link>
@@ -36,7 +36,7 @@ export default function Footer() {
                 <li>
                   <Link
                     href="/#experience"
-                       className="text-gray-600 dark:text-gray-300 hover:text-gray-900 dark:hover:text-white transition-colors focus-visible:outline-blue-500"
+                       className="inline-block py-1 text-gray-600 dark:text-gray-300 hover:text-gray-900 dark:hover:text-white transition-colors focus-visible:outline-blue-500"
                   >
                     {t("experienceTitle")}
                   </Link>
@@ -44,7 +44,7 @@ export default function Footer() {
                 <li>
                   <Link
                     href="/#contact"
-                       className="text-gray-600 dark:text-gray-300 hover:text-gray-900 dark:hover:text-white transition-colors focus-visible:outline-blue-500"
+                       className="inline-block py-1 text-gray-600 dark:text-gray-300 hover:text-gray-900 dark:hover:text-white transition-colors focus-visible:outline-blue-500"
                   >
                     {t("contact")}
                   </Link>
