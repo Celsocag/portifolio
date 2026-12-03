@@ -181,9 +181,6 @@ export default function Home() {
                 {t("heroDescription")}
               </p>
               <div className="flex flex-col gap-4 sm:flex-row">
-                <Button size="lg" asChild className="bg-blue-600 text-white hover:bg-blue-700">
-                  <Link href="#experience">{t("viewMyWork")}</Link>
-                </Button>
                 <Button
                   variant="outline"
                   size="lg"
