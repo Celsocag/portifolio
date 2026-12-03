@@ -416,7 +416,7 @@ export default function Home() {
               href="mailto:celsoalbugo@gmail.com"
               className="group bg-white dark:bg-gray-800 p-6 rounded-lg border border-gray-200 dark:border-gray-700 hover:border-blue-500 dark:hover:border-blue-400 transition-all duration-300 hover:transform hover:scale-105 focus-visible:outline-blue-500 shadow-sm hover:shadow-md"
               role="listitem"
-              aria-label="Enviar email para celsoalbugo@gmail.com"
+              aria-label={t("emailAria")}
             >
               <div className="text-center">
                 <Mail
@@ -425,7 +425,7 @@ export default function Home() {
                 />
                 <h3 className="text-lg font-semibold mb-2 text-gray-900 dark:text-white transition-colors duration-300">{t("email")}</h3>
                 <p className="mx-auto max-w-xs break-words text-gray-600 dark:text-gray-300 group-hover:text-gray-900 dark:group-hover:text-white transition-colors">
-                  celsoalbugo@gmail.com
+                  {t("emailCta")}
                 </p>
               </div>
             </a>
@@ -445,7 +445,7 @@ export default function Home() {
                   aria-hidden="true"
                 />
                 <h3 className="text-lg font-semibold mb-2 text-gray-900 dark:text-white transition-colors duration-300">{t("phone")}</h3>
-                <p className="text-gray-600 dark:text-gray-300 group-hover:text-gray-900 dark:group-hover:text-white transition-colors">+55 11 978283108</p>
+                <p className="text-gray-600 dark:text-gray-300 group-hover:text-gray-900 dark:group-hover:text-white transition-colors">{t("whatsappCta")}</p>
               </div>
             </a>
 
