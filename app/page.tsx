@@ -87,11 +87,11 @@ export default function Home() {
         logo: "https://media.licdn.com/dms/image/v2/D4D0BAQHovPVPTiORFA/company-logo_200_200/company-logo_200_200/0/1721908604071/think4_logo?e=1755129600&v=beta&t=MJR4sTEOSTgPx3kqGSRwmV0qJuDom9fS5kZWlYQl7tQ",
       },
       {
-        company: "Exclusiva Sex Shop",
+        company: "Exclusiva (e-commerce)",
         title: "Desenvolvedor de Front-end",
         period: "Novembro 2020 - Novembro 2021",
         description: [
-          "Atuei como único desenvolvedor front-end no projeto de desenvolvimento do e-commerce da Exclusiva Sex Shop, uma das maiores redes de sex shop do Brasil, com forte presença no comércio eletrônico.",
+          "Atuei como único desenvolvedor front-end no projeto de desenvolvimento do e-commerce da Exclusiva, uma das maiores redes do seu segmento no Brasil, com forte presença no comércio eletrônico.",
           "Desenvolvi e mantive interfaces responsivas com Angular (versão 2+), utilizando HTML5, CSS3 (SASS), Bootstrap e Material Design, com base em layouts definidos pela equipe de design.",
           "Implementei componentes reutilizáveis e lógica de exibição dinâmica com TypeScript e Angular, seguindo boas práticas de estrutura de projeto.",
           "Criei landing pages promocionais com foco em usabilidade e taxa de conversão.",
@@ -143,11 +143,11 @@ export default function Home() {
         logo: "https://media.licdn.com/dms/image/v2/C4E0BAQEudSLDl1ccow/company-logo_200_200/company-logo_200_200/0/1631312273160?e=1755129600&v=beta&t=O30S9GIyEQyHE4LCHWsb2K2xfwJe7LZwzarFoTmAZNo",
       },
       {
-        company: "Exclusiva Sex Shop",
+        company: "Exclusiva (e-commerce)",
         title: "Front-End Developer",
         period: "November 2020 – November 2021",
         description: [
-          "Worked as the sole front-end developer on the e-commerce project for Exclusiva Sex Shop, one of the largest sex shop chains in Brazil, with a strong online presence.",
+          "Worked as the sole front-end developer on the e-commerce project for Exclusiva, one of the largest chains in its segment in Brazil, with a strong online presence.",
           "Developed and maintained responsive interfaces with Angular (2+), using HTML5, CSS3 (SASS), Bootstrap, and Material Design, based on layouts defined by the design team.",
           "Implemented reusable components and dynamic display logic with TypeScript and Angular, following project structure best practices.",
           "Created promotional landing pages focused on usability and conversion rate.",

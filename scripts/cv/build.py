@@ -96,7 +96,7 @@ PT = dict(
                  "Realizei ajustes em banco de dados MSSQL (consultas, alterações e modelagens básicas) de apoio ao front-end.",
              ]),
         dict(role="Desenvolvedor Front-End", dates="nov/2020 – nov/2021",
-             company="Exclusiva Sex Shop (e-commerce) · São Paulo, SP",
+             company="Exclusiva (e-commerce) · São Paulo, SP",
              intro="Único desenvolvedor front-end no projeto do e-commerce de uma das maiores redes do segmento no Brasil.",
              bullets=[
                  "Desenvolvi e mantive interfaces responsivas com Angular, HTML5, CSS3 (SASS), Bootstrap e Material Design, a partir dos layouts da equipe de design.",
@@ -162,7 +162,7 @@ EN = dict(
                  "Made adjustments to MSSQL databases (queries, changes, and basic modeling) to support the front end.",
              ]),
         dict(role="Front-End Developer", dates="Nov 2020 – Nov 2021",
-             company="Exclusiva Sex Shop (e-commerce) · São Paulo, Brazil",
+             company="Exclusiva (e-commerce) · São Paulo, Brazil",
              intro="Sole front-end developer on the e-commerce project of one of the largest chains in its segment in Brazil.",
              bullets=[
                  "Developed and maintained responsive interfaces with Angular, HTML5, CSS3 (SASS), Bootstrap, and Material Design, based on the design team's layouts.",
