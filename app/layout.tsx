@@ -10,7 +10,7 @@ import { LanguageProvider } from "@/lib/contexts/language-context"
 const inter = Inter({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
-  title: "Celso Gonçalves - Desenvolvedor Front-end Sênior | Angular | TypeScript",
+  title: "Celso Gonçalves - Desenvolvedor Front-end Sênior | Angular | TypeScript | React",
   description:
     "Portfólio de Celso Gonçalves, desenvolvedor front-end sênior especializado em Angular e TypeScript.",
   keywords: "desenvolvedor front-end sênior, Angular, TypeScript, RxJS, JavaScript, acessibilidade, desenvolvimento web, SQL Server",
@@ -22,8 +22,8 @@ export const metadata: Metadata = {
     type: "website",
     locale: "pt_BR",
     alternateLocale: "en_US",
-    siteName: "Celso Gonçalves - Desenvolvedor Front-end Sênior | Angular | TypeScript",
-    title: "Celso Gonçalves - Desenvolvedor Front-end Sênior | Angular | TypeScript",
+    siteName: "Celso Gonçalves - Desenvolvedor Front-end Sênior | Angular | TypeScript | React",
+    title: "Celso Gonçalves - Desenvolvedor Front-end Sênior | Angular | TypeScript | React",
     description:
       "Portfólio de Celso Gonçalves, desenvolvedor front-end sênior especializado em Angular e TypeScript.",
     images: [
@@ -31,13 +31,13 @@ export const metadata: Metadata = {
         url: "/og-image.jpg",
         width: 1200,
         height: 630,
-        alt: "Celso Gonçalves - Desenvolvedor Front-end Sênior | Angular | TypeScript",
+        alt: "Celso Gonçalves - Desenvolvedor Front-end Sênior | Angular | TypeScript | React",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Celso Gonçalves - Desenvolvedor Front-end Sênior | Angular | TypeScript",
+    title: "Celso Gonçalves - Desenvolvedor Front-end Sênior | Angular | TypeScript | React",
     description:
       "Portfólio de Celso Gonçalves, desenvolvedor front-end sênior especializado em Angular e TypeScript.",
     images: ["/og-image.jpg"],

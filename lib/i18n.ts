@@ -14,7 +14,7 @@ export const translations = {
     // Hero Section
     heroTitle: "Olá, eu sou",
     heroDescription:
-      "Desenvolvedor Front-end Sênior | Angular | TypeScript",
+      "Desenvolvedor Front-end Sênior | Angular | TypeScript | React",
     downloadCV: "Baixar Currículo (PDF)",
     getInTouch: "Entre em Contato",
 
@@ -66,7 +66,7 @@ export const translations = {
     responseTime: "Normalmente respondo em até 24 horas. Ansioso para ouvir de você!",
 
     // Footer
-    footerDescription: "Desenvolvedor Front-end Sênior | Angular | TypeScript",
+    footerDescription: "Desenvolvedor Front-end Sênior | Angular | TypeScript | React",
     quickLinks: "Links Rápidos",
     connect: "Conectar",
     allRightsReserved: "Todos os direitos reservados.",
@@ -90,7 +90,7 @@ export const translations = {
     // Hero Section
     heroTitle: "Hi, I'm",
     heroDescription:
-      "Senior Front-End Developer | Angular | TypeScript",
+      "Senior Front-End Developer | Angular | TypeScript | React",
     downloadCV: "Download Resume (PDF)",
     getInTouch: "Get In Touch",
 
@@ -142,7 +142,7 @@ export const translations = {
     responseTime: "I typically respond within 24 hours. Looking forward to hearing from you!",
 
     // Footer
-    footerDescription: "Senior Front-End Developer | Angular | TypeScript",
+    footerDescription: "Senior Front-End Developer | Angular | TypeScript | React",
     quickLinks: "Quick Links",
     connect: "Connect",
     allRightsReserved: "All rights reserved.",
